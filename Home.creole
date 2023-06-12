@@ -13,7 +13,7 @@ class Missions {
   };
 };
 ```
-Templates (for `template` field above):
+Templates (for template field above):
 * Antistasi_Altis.Altis
 * Antistasi_Malden.Malden
 * Antistasi_SefrouRamal.SefrouRamal
